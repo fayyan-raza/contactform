@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color:gray;
+}
+
+.main {
+    background-color: rosybrown;
+    width: 500px;
+    height: 360px;
+    margin: 10vh auto;
+    position: relative;
+
+}
+
+
+.hero {
+    background-color: aliceblue;
+    width: 440px;
+    height: 260px;
+    border-radius: 10px;
+  position: absolute;
+  left:25px;
+  top: 30px;
+
+}
+  form {
+    margin: 20px;
+  }
+
+  form input{
+    margin: 2px;
+  }
+
+  h1{
+    text-align: center;
+    margin-bottom: 2px;
+    color: lightskyblue;
+  }
+
+
+  .t1{
+    margin-left: 30px;
+  }
+
+
+  select{
+    width: 136px;
+  }
+
+
+  .msg{
+    position: absolute;
+    bottom: 90px;
+    left: 80px;
+  }
+
+
+  textarea{
+ position :absolute;
+ width: 230px;
+ height: 80px;
+ top: 130px;
+ left: 25px;
+
+  }
+
+
+button{
+          width: 100px;
+      padding: 3px;
+      border-radius: 5px;
+}
+
+
+  .b1{
+    color: white;
+    background-color: black;
+    bottom: 20px;
+    position: absolute;
+
+  }
+
+
+
+
+  .b2{
+    position: absolute;
+    bottom:20px ;
+    right:180px ;  
+  }
